@@ -1,6 +1,3 @@
-[submodule "thirdparty/pipline-tester-py"]
-	path = thirdparty/pipline-tester-py
+[submodule "thirdparty/pipline_tester-py"]
+	path = thirdparty/pipline_tester-py
 	url = https://github.com/ceerRep/pipeline-tester-py.git
-[submodule "thirdparty/mips-asm-test"]
-	path = thirdparty/mips-asm-test
-	url = https://github.com/ceerRep/mips-asm-test.git
